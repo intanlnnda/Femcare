@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 40" fill="none">
+    <!-- 3 Petals Icon -->
+    <g transform="translate(4, 4)">
+        <!-- Top right petal -->
+        <path d="M14 16 C14 8 20 2 26 2 C28 8 22 15 14 16 Z" fill="#de5187" />
+        <!-- Bottom left petal -->
+        <path d="M14 16 C6 14 0 20 0 26 C6 28 13 22 14 16 Z" fill="#de5187" />
+        <!-- Bottom right petal -->
+        <path d="M14 16 C16 23 22 29 28 27 C29 21 23 15 14 16 Z" fill="#de5187" />
+    </g>
+    <!-- Text: FemCare -->
+    <text x="38" y="27" font-family="'Plus Jakarta Sans', 'Outfit', sans-serif" font-size="22" font-weight="800" letter-spacing="-0.5px">
+        <tspan fill="#583050">Fem</tspan><tspan fill="#de5187">Care</tspan>
+    </text>
+</svg>
